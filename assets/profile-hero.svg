@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="48" y1="18" x2="1128" y2="372" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset=".52" stop-color="#101B36"/>
+      <stop offset="1" stop-color="#17122E"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="168" y1="45" x2="1054" y2="331" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8CEBFF" stop-opacity=".78"/>
+      <stop offset=".5" stop-color="#9E9BFF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#D8A5FF" stop-opacity=".7"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#63E6FF"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 72) rotate(135) scale(380 300)">
+      <stop stop-color="#7C3AED" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 350) rotate(-30) scale(400 230)">
+      <stop stop-color="#0891B2" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#0891B2" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#020617" flood-opacity=".42"/></filter>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".035"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="380" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#glowA)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#glowB)"/>
+  <circle cx="1012" cy="68" r="105" fill="#8B5CF6" fill-opacity=".16" filter="url(#blur)"/>
+  <circle cx="188" cy="330" r="120" fill="#06B6D4" fill-opacity=".13" filter="url(#blur)"/>
+  <path d="M0 280C190 210 260 350 430 290C600 230 700 115 870 150C1010 178 1090 245 1200 190V380H0V280Z" fill="#FFFFFF" fill-opacity=".018"/>
+  <rect x="18" y="18" width="1164" height="344" rx="22" stroke="url(#edge)" stroke-opacity=".46"/>
+  <g opacity=".5">
+    <circle cx="56" cy="55" r="4" fill="#67E8F9"/><circle cx="74" cy="55" r="4" fill="#A5B4FC"/><circle cx="92" cy="55" r="4" fill="#C4B5FD"/>
+    <path d="M1035 45h92M1054 58h73M1073 71h54" stroke="#C4B5FD" stroke-opacity=".38" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="76" y="126" fill="#A5F3FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">DESIGNER  /  DEVELOPER</text>
+  <text x="72" y="205" fill="#F8FAFC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="-2">sa77siyam</text>
+  <text x="77" y="247" fill="#CBD5E1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20" font-weight="400">Thoughtful design. Useful digital experiences.</text>
+  <g filter="url(#shadow)">
+    <rect x="790" y="104" width="315" height="194" rx="22" fill="url(#card)" stroke="url(#edge)" stroke-opacity=".7"/>
+    <rect x="806" y="120" width="283" height="162" rx="15" stroke="#FFFFFF" stroke-opacity=".12"/>
+    <rect x="828" y="143" width="70" height="70" rx="19" fill="url(#accent)" fill-opacity=".22" stroke="#A5F3FC" stroke-opacity=".62"/>
+    <path d="M850 178l13 13 15-27" stroke="#CFFAFE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="922" y="148" width="135" height="10" rx="5" fill="#E2E8F0" fill-opacity=".8"/>
+    <rect x="922" y="168" width="103" height="7" rx="3.5" fill="#CBD5E1" fill-opacity=".38"/>
+    <rect x="828" y="234" width="229" height="28" rx="9" fill="#FFFFFF" fill-opacity=".075" stroke="#FFFFFF" stroke-opacity=".11"/>
+    <circle cx="847" cy="248" r="5" fill="#67E8F9"/>
+    <rect x="861" y="244" width="95" height="7" rx="3.5" fill="#E2E8F0" fill-opacity=".6"/>
+    <rect x="1019" y="244" width="23" height="7" rx="3.5" fill="#A78BFA" fill-opacity=".8"/>
+  </g>
+  <text x="78" y="322" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2.5">CREATE  •  BUILD  •  IMPROVE</text>
+</svg>
