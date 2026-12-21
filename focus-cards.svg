@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="230" viewBox="0 0 1100 230" fill="none">
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1224"/><stop offset="1" stop-color="#17152F"/></linearGradient>
+  <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67E8F9" stop-opacity=".7"/><stop offset="1" stop-color="#C4B5FD" stop-opacity=".55"/></linearGradient>
+  <linearGradient id="fill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF" stop-opacity=".13"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".035"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67E8F9"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
+ </defs>
+ <rect width="1100" height="230" rx="24" fill="url(#bg)"/>
+ <g>
+  <rect x="18" y="18" width="337" height="194" rx="18" fill="url(#fill)" stroke="url(#stroke)" stroke-opacity=".65"/>
+  <rect x="381" y="18" width="337" height="194" rx="18" fill="url(#fill)" stroke="url(#stroke)" stroke-opacity=".65"/>
+  <rect x="744" y="18" width="337" height="194" rx="18" fill="url(#fill)" stroke="url(#stroke)" stroke-opacity=".65"/>
+ </g>
+ <g stroke="url(#cyan)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="48" y="48" width="43" height="43" rx="11" stroke-opacity=".9"/><path d="M58 77l10-17 10 17M62 70h12"/>
+  <rect x="411" y="48" width="43" height="43" rx="11" stroke-opacity=".9"/><path d="M421 61h23M421 69h17M421 77h20"/>
+  <rect x="774" y="48" width="43" height="43" rx="11" stroke-opacity=".9"/><path d="M785 59l-7 11 7 11M806 59l7 11-7 11M801 57l-10 26"/>
+ </g>
+ <g font-family="Inter,Segoe UI,Arial,sans-serif">
+  <text x="48" y="126" fill="#F8FAFC" font-size="20" font-weight="700">UI / UX DESIGN</text>
+  <text x="48" y="153" fill="#AAB7CC" font-size="13">Clear, intuitive experiences</text>
+  <text x="411" y="126" fill="#F8FAFC" font-size="20" font-weight="700">VISUAL DESIGN</text>
+  <text x="411" y="153" fill="#AAB7CC" font-size="13">Visual identity and brand systems</text>
+  <text x="774" y="126" fill="#F8FAFC" font-size="20" font-weight="700">DEVELOPMENT</text>
+  <text x="774" y="153" fill="#AAB7CC" font-size="13">Building functional digital products</text>
+  <g fill="#67E8F9" fill-opacity=".9"><circle cx="51" cy="181" r="3"/><circle cx="414" cy="181" r="3"/><circle cx="777" cy="181" r="3"/></g>
+  <g fill="#94A3B8" font-size="11" letter-spacing="1.2"><text x="62" y="185">DESIGN</text><text x="425" y="185">IDENTITY</text><text x="788" y="185">BUILD</text></g>
+ </g>
+</svg>
